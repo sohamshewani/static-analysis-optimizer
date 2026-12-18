@@ -1,0 +1,11 @@
+#!/bin/sh
+# Test runner for static-analysis-optimizer in C++
+
+# Build the project
+make
+
+# Run unit tests
+make test
+
+# Run integration tests
+make integration_test

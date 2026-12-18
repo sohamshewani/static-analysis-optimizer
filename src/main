@@ -1,0 +1,11 @@
+# src/main.cpp
+
+#include <iostream>
+#include <include/cfg_builder.h>
+
+int main() {
+	std::cout << "Static Analysis Optimizer is running.\n";
+	CFG_Builder builder;
+	// Perform necessary initialization and setup using builder
+	return 0;
+}
